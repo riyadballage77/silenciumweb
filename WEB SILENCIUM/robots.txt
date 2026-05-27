@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Bloquear archivos innecesarios para indexación
+Disallow: /fotos/favicon*
+Disallow: /fotos/*.webmanifest
+
+# Sitemap
+Sitemap: https://silenciumspa.com/sitemap.xml
